@@ -1,13 +1,1 @@
-[
-  {
-    "id": "DR-93ZQL96",
-    "createdAt": "2026-12-09T14:56:28.845Z",
-    "name": "TEST ENROLMENT - delete me",
-    "phone": "01000000000",
-    "courseSlug": "html-css-basics",
-    "courseTitle": "HTML and CSS from zero",
-    "reference": "TEST-REF-DR",
-    "note": "",
-    "status": "pending"
-  }
-]
+[]
